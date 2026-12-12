@@ -1,0 +1,117 @@
+{
+  "title": "Split Brain",
+  "language": [
+    "en"
+  ],
+  "hook": "Sprint through wild brain shifts",
+  "game_overview": "Race your ghost shadow across procedural 2D parkour courses while sudden Brain Shifts remix gravity, speed, and controls in real time.",
+  "artstyle": "modern-vector",
+  "genre": "platformer",
+  "winning_condition": "In 20-Chunk Race, cross the Finish Tape at the end of the 20-chunk course to beat your Brain Shadow rival. In Endless Survival, sprint as far as possible across escalating infinite chunks to set a persistent Best Distance High Score. In Dual-Control (1P), guide both Top and Bottom runners simultaneously across the 20-chunk course without exhausting your shared 3-Heart life pool to earn 1.5x Bonus Coins.",
+  "losing_condition": "In 20-Chunk Race, hazard hits or pitfalls trigger a confetti-pop and instant 0.35s checkpoint respawn. In Endless Survival, hitting a hazard or pitfall without an active Phase Shield ends the run and records your distance. In Dual-Control (1P), unshielded hazard hits or pitfalls cost 1 Heart from the shared 3-Heart pool; losing all 3 Hearts ends the run.",
+  "player_mode": "single_player",
+  "supported_orientations": [
+    "any"
+  ],
+  "input_methods": [
+    "touch",
+    "mouse",
+    "keyboard"
+  ],
+  "score_options": {
+    "score_type": "time",
+    "score_order": "lower_is_better"
+  },
+  "low_end_device_support": true,
+  "mobile_playable": true,
+  "tv_playable": false,
+  "content_descriptors": [],
+  "controls": [
+    {
+      "input": "A / Left Arrow / Touch: Left-thumb Red LEFT button (hold)",
+      "action": "Move left in Race/Endless (in Dual-Control 1P: A moves Top Runner left, Left Arrow moves Bottom Runner left)."
+    },
+    {
+      "input": "D / Right Arrow / Touch: Left-thumb Blue RIGHT button (hold)",
+      "action": "Move right in Race/Endless (in Dual-Control 1P: D moves Top Runner right, Right Arrow moves Bottom Runner right)."
+    },
+    {
+      "input": "W / Up Arrow / Spacebar / Touch: Right-thumb Green JUMP button (tap/hold)",
+      "action": "Jump in Race/Endless (in Dual-Control 1P: W jumps Top Runner, Up Arrow jumps Bottom Runner)."
+    },
+    {
+      "input": "S / Down Arrow / Shift / Touch: Right-thumb Yellow DUCK/SLIDE button (hold)",
+      "action": "Crouch-slide on ground or Fast-Fall / Ground-Pound in mid-air with seamless one-handed or dual-handed keyboard support (in Dual-Control 1P: S / Left Shift controls Top Runner, Down Arrow / Right Shift controls Bottom Runner)."
+    },
+    {
+      "input": "Esc / P / Touch: PAUSE button",
+      "action": "Pause or resume the active run with Resume, Accessibility, Restart, and Quit to Title options."
+    },
+    {
+      "input": "Enter / Touch: SKIP button",
+      "action": "Skip the Start-Gate Warmup immediately for returning runners."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Touch Controls Plan",
+      "content": "Automatic input detection renders large glossy split-thumb touch buttons on touch devices (and via a small corner ON/OFF toggle for hybrid laptops/tablets) with full multi-touch pointerId tracking. In 20-Chunk Race and Endless Survival, Bottom-Left holds Red LEFT and Blue RIGHT buttons while Bottom-Right holds Green JUMP and Yellow DUCK/SLIDE buttons (squishing with ripple rings and swapping Left/Right on Inverted Brain Shifts). In Dual-Control (1P), the Left Touch Deck controls the Top Runner and the Right Touch Deck independently controls the Bottom Runner simultaneously; in phone portrait mode, the bottom 30% hosts the dedicated touch deck so thumbs never obscure the upper gameplay viewports.",
+      "summary": "Ergonomic multi-touch split-thumb buttons for solo modes and independent Left/Right touch decks for Dual-Control (1P)."
+    },
+    {
+      "title": "Design Pillars",
+      "content": "1. Instant Kinetic Joy: Forgiving 8-frame Coyote Time, 8-frame Jump Buffering, and instant 0.35s checkpoint respawns keep momentum nonstop. 2. Split-Screen Ghost Rivalry: A live Brain Shadow (personal best ghost or adaptive AI Pace-Bot) races simultaneously in the lower viewport. 3. Telegraphed Brain Shifts: Unpredictable 4–8s physics/control shifts with crisp 1.5s audio-visual warnings create thrilling flow improvisation. 4. High-Contrast Toybox Clarity: Bold outlines and color-coded gear make hazards readable in under 0.2s on every screen size.",
+      "summary": "Kinetic flow, instant readability, playful chaos, and zero-downtime arcade mastery."
+    },
+    {
+      "title": "Responsive Split-Screen & Onboarding",
+      "content": "Split-Screen View (Default) with 1-Click Fullscreen Toggle (locked to 50/50 Split-Screen in Dual-Control 1P). Title Screen displays PLAY, 3-Mode Toggle [20-CHUNK RACE / ENDLESS SURVIVAL / DUAL-CONTROL (1P)], Shadow Difficulty [CHILL / RIVAL / PRO], View Toggle [SPLIT-SCREEN / FULLSCREEN], Power-Ups [ON / OFF], a compact STATS badge (Total Wins, Best 20-Chunk Time, Best Endless Distance), a compact CHALLENGES card (3 rotating goals awarding +75 Coins each), a 2-tab SHOP modal (SKINS & UPGRADES), and top-corner Gear Settings Drawer, Mute, and Touch toggles. During runs, a top-corner Pause button (Esc / P) opens Resume, Restart, and Quit to Title cleanly.",
+      "summary": "Adaptive split-screen viewports, 3 single-player mode toggles, Settings drawer, Pause menu, Stats badge, Challenges, and Shop."
+    },
+    {
+      "title": "Core Loop",
+      "content": "Players choose between 20-Chunk Race (vs. CHILL/RIVAL/PRO Brain Shadow), Endless Survival (infinite chunks with 5-chunk speed ramps and faster Brain Shifts), or Dual-Control (1P) (controlling Top L-Brain Runner via WASD/Left Touch and Bottom R-Brain Runner via Arrow Keys/Right Touch simultaneously across the 20-chunk course with a shared 3-Heart pool and 1.5x Bonus Coins for finishing both runners together). Earned coins unlock 6 Shop Skins and 3 persistent multi-tier Upgrades (Magnet Radius, Shield Charge, Flow Retention).",
+      "summary": "Choose Race, Endless Survival, or Dual-Control (1P) -> Warmup -> Sprint & adapt to Brain Shifts -> Earn coins -> Unlock Skins & Upgrades."
+    },
+    {
+      "title": "Core Mechanics",
+      "content": "1. Randomized Brain Shifts (every 4.0–8.0s, tightening smoothly over time in Endless Survival): NORMAL, LOW-GRAVITY, TURBO SPEED, and INVERTED, each with a 1.5s center-top countdown badge and directional edge tinting. 2. Mid-Air Fast-Fall / Ground-Pound: Rapid downward dive in mid-air with Super Spring boost synergy on bounce pads. 3. Harmonic Flow Combo Engine: Clean moves build FLOW x2, x3, x4... (+5% speed/stack up to +25%, rainbow aura, pentatonic notes, dynamic x3+ camera zoom-out). 4. Clutch Saves: Near-miss saves trigger hit-stop, screen-shake, confetti, and +10 coins. 5. Toggleable Mystery Orb Power-Ups: HYPER-FOCUS, JET-SPRING, COIN MAGNET, and PHASE SHIELD. 6. Permanent Coin-Sink Upgrades (Levels 1–3 with progress pips in the Shop UPGRADES tab): MAGNET RADIUS (expands Coin Magnet pull radius and adds +1.5s duration per level), SHIELD CHARGE (starts every run with a free Phase Shield and recharges shields across checkpoints at higher tiers), and FLOW RETENTION (retains 1–3 stacks of Flow Combo on obstacle clips instead of resetting to zero).",
+      "summary": "Brain Shifts, Mid-Air Fast-Fall, Flow Combos, Clutch Saves, Endless 5-Chunk Ramps, Power-Ups, and 3-Tier Permanent Shop Upgrades."
+    },
+    {
+      "title": "Procedural Map & Chunk Architecture",
+      "content": "Each run stitches modular chunks (~900px / 30m wide each; 20 chunks in 20-Chunk Race or streamed infinitely in Endless Survival) from 8 archetypes: Gap_Jump (timed pitfall leaps), Low_Slide (overhead neon lasers requiring Duck/Slide while sprinting), Bounce_Climb (springy trampoline pads launching upward), Moving_Platforms (rhythmic floating platforms), Laser_Thread (mid-air gap requiring Jump + Duck together), Sprint_Straightaway (fast flat runway with upper coin/orb routes), plus 2 high-intensity Zones 3 & 4 archetypes—Laser_Sweep (rhythmic vertical laser gates pulsing on/off with a clear 0.6s telegraph glow before activating) and Double_Spring_Gap (chained Spring Bounce Pads over wide pitfalls rewarding mid-air Fast-Fall dives onto the second pad for a massive Super Spring speed boost). Pacing Rules: Never place Low_Slide, Laser_Thread, or Laser_Sweep back-to-back; always place a Sprint_Straightaway every 3–4 chunks; ramp obstacle intensity smoothly from Zone 1 to Zone 4. Glowing Checkpoint Gates sit every 5 chunks, shattering in fireworks on pass. Embedded inside the neon split-screen divider bar, a live Race Track progress bar shows synced runner and shadow icons alongside an accurate real-time lead/deficit distance indicator (+Xm in green when ahead, -Xm in coral when behind, 0m when tied).",
+      "summary": "Rule-based generator with 8 chunk archetypes, checkpoints every 5 chunks, and live Race Track +Xm/-Xm gap indicator."
+    },
+    {
+      "title": "Movement & Scrolling Alignment",
+      "content": "Scrolling Axis: Horizontal (left-to-right side-scrolling parkour). Asset Orientation Baseline: All runners, shadow ghosts, gates, lasers, bounce pads, and platforms use Side-Profile orientation facing right (3 o'clock), flipping horizontally via scaleX = -1 when reversing left. Movement Physics Dynamics: Crisp gravity-driven 2D platforming with snappy ground acceleration/deceleration, 8-frame Coyote Time, 8-frame Jump Buffering, variable jump height, momentum-preserving crouch-slide that shrinks hitbox height by 50%, mid-air Fast-Fall / Ground-Pound dives (triggering massive Super Spring speed boosts when slamming onto Spring Bounce Pads in Double_Spring_Gap chunks), and dynamic physics modifiers for Low-Gravity, Turbo Speed, and Flow Combo stacks. Camera Behavior: Forward-looking horizontal look-ahead offset showing oncoming hazards, soft vertical tracking, smooth dynamic camera zoom-out as Flow Combo reaches x3 and higher (easing down to ~0.88x for wider forward sightlines with seamless full-bleed parallax coverage), and synchronized independent camera tracking for the bottom Brain Shadow viewport.",
+      "summary": "Horizontal left-to-right side-profile platforming with fast-fall spring boosts and Flow Combo dynamic zoom-out camera."
+    },
+    {
+      "title": "Visual Hierarchy & Layering",
+      "content": "Layer Separation: Layered parallax backdrops smoothly crossfade across 4 toybox color zones—Zone 1: Sunny Coral & Sky Blue, Zone 2: Electric Mint & Deep Teal, Zone 3: Sunset Magenta & Ultraviolet, Zone 4: Golden Arcade Rush—rendered in softer atmospheric tones with zero collision. Playfield solid platforms feature chunky bold dark outlines, glossy top bevels, and high contrast. Obstacle & Hazard Affordance: Lethal hazards share pulsing crimson-magenta neon cores with warning emitters, and pulsing laser barriers project a crisp faint dashed telegraph beam and emitter charge glow at least 0.5s before activating. Floating Status Callouts ('POP! RESPAWN', 'CLUTCH SAVE!', '+1 FLOW', 'SUPER BOOST!') sit elevated and vertically staggered above the runner inside crisp dark neon-bordered pill backdrops so they never overlap obstacle labels like 'SLIDE'. Active Brain Shifts apply subtle directional screen-edge tinting (purple pulse + opposing chevrons for INVERTED, cyan edge glow + upward float particles for LOW-GRAVITY, golden tint + horizontal speed lines for TURBO), while the 1.5s incoming shift warning renders an unmissable center-top badge ('INCOMING: INVERTED', 'INCOMING: LOW-GRAV', 'INCOMING: TURBO', 'INCOMING: NORMAL') with a 3-tick progress bar.",
+      "summary": "Desaturated parallax backdrops, high-contrast outlined obstacles, laser telegraphs, elevated pill callouts, and peripheral shift edge tinting."
+    },
+    {
+      "title": "Characters, Skins & Rival",
+      "content": "Expressive Runner: Articulated compact bipedal toybox sprinter rendered with crisp dark vector outlines and zero clipping across 7 persistent skins—Free Default Hyper Runner (rainbow trail) plus 6 direct-purchase Shop skins: Cyber Bot (50 Coins, cyan lightning trail), Astro Cat (100 Coins, starfield trail), Toastie (150 Coins, golden crumb particles), Spark Hopper (200 Coins, electric spark particles), Shadow Ninja (250 Coins, purple smoke puffs), and Golden Crown (400 Coins, continuous mini-confetti trail)—featuring expressive eyes, squash-and-stretch, and 4 glowing color-coded attachments (Red Left Thruster, Blue Right Thruster, Green Spring Boots, Yellow Visor Helmet). Brain Shadow Rival: Translucent holographic rival racing the same course in the bottom viewport using authentic shared platformer physics, human-like 0.25s–0.45s reaction delays, occasional hazard clips/pitfall mistakes with holographic confetti-pops and 0.35s checkpoint respawns, and a base speed cap that never outpaces a clean full-speed player. Selectable rubber-banding difficulty tiers: CHILL (~75% base speed, slows noticeably >1 chunk ahead, frequent Brain Shift mistakes), RIVAL (dynamically paces within ±0.8 chunks for neck-and-neck photo-finishes), and PRO (~95% optimal speed with fewer mistakes, rewarding clean Flow Combos and Clutch Saves).",
+      "summary": "Expressive color-coded arcade sprinter with 7 skins and fair, human-like rubber-banding Brain Shadow tiers."
+    },
+    {
+      "title": "Fairness Tools",
+      "content": "8-frame Coyote Time and 8-frame Jump Buffering (expandable to 15-frame Coyote Time, 14-frame Jump Buffering, and 15% trimmed hazard hitboxes via the Generous Coyote Time & Hitbox Forgiveness toggle) plus a 70% / 85% / 100% Game Speed Assist slider let players tailor responsiveness alongside CHILL, RIVAL, and PRO AI tiers. Every Brain Shift displays an unmissable 1.5s center-top warning badge with distinct geometric icons, text labels, 3-notch progress bar, and distinct per-shift synth chimes and 3 countdown beeps. Pulsing laser barriers project clear >=0.5s telegraph beams and warning triangles before going lethal.",
+      "summary": "Input forgiveness buffers, Generous Coyote Time & 15% hazard trim assist, Game Speed Assist (70%/85%/100%), and 1.5s multi-sensory telegraphs."
+    },
+    {
+      "title": "Juice, Audio & Game Feel",
+      "content": "Anticipation/Input Juice: Elastic hover/press bounce on all UI controls, runner squash-and-stretch on jump/land/slide, downward neon streaks and directional dust puffs on landings and wall/ledge clips, tactile touch-button ripple rings, and 4-attachment warmup spark bursts. State Change Juice: Crisp neon afterimage silhouettes during TURBO SPEED, HYPER-FOCUS, and Super Spring boosts; dynamic per-skin trails; Flow Combo x3+ camera zoom-out; Endless 5-chunk speed-up milestone banners; and Shop upgrade spark bursts + celebratory chords. Impact/Resolution Juice: 4-frame hit-stop freeze + punchy screen-shake on Checkpoint Gates and Clutch Saves, slow-mo Finish Tape confetti cannons, plus celebratory confetti and sparkle particle bursts erupting behind the Victory and Endless Game Over modals whenever setting a NEW PERSONAL BEST! or sweeping all 3 Challenges. Dynamic Web Audio Soundtrack & SFX: Seamlessly looping Arcade Rush Theme ramping tempo +12% in Zone 4 with persistent Mute toggle and synthesized SFX.",
+      "summary": "Arcade Rush Theme Web Audio soundtrack, neon afterimages, directional dust puffs, Victory confetti/sparkles, and Shop upgrade chords."
+    },
+    {
+      "title": "Accessibility & Structural Integrity",
+      "content": "Dedicated Accessibility Panel (accessible via an Accessibility icon button on both the Title Screen and Pause Menu, synced with Settings and persisted in localStorage): 1. Visual & Colorblind Support—High Contrast Mode (darkens parallax backdrops, adds bold white/black outlines to runners, platforms, coins, orbs, gates, and hazards, and boosts UI/touch button contrast), Colorblind-Safe Telegraphs (adds distinct geometric SVG icons and text labels directly on Brain Shifts—Upward Arrows for Low-Grav, Lightning Bolts for Turbo, Crossed Arrows for Inverted—and Warning Triangles + hatch lines on active lasers), and 3-way Reduced Motion / Screen Shake (FULL / REDUCED / OFF governing shake, hit-stop flashes, speed lines, and background pulses). 2. Assist Options—Game Speed Assist slider (70% / 85% / 100%) scaling simulation cleanly, and Generous Coyote Time & Hitbox Forgiveness (widened grace windows + 15% smaller hazard hitboxes) alongside CHILL / RIVAL / PRO tiers. 3. Audio & Controls—Independent Music Volume and SFX Volume sliders, Mute All toggle, distinct per-shift 1.5s audio chimes and 3 countdown beeps, full one-handed or dual-handed keyboard support (WASD, Arrows, Spacebar Jump, Shift/S/Down Slide), and high-contrast touch buttons. Structural Integrity: Clean Pause/Resume (Esc / P), bounded 60fps particle pooling, and zero-overlap Web Audio teardown.",
+      "summary": "Dedicated Accessibility panel (Title & Pause) with High Contrast, Colorblind-Safe Telegraphs, Reduced Motion, Game Speed Assist, Hitbox Forgiveness, and Audio/Control options."
+    }
+  ]
+}

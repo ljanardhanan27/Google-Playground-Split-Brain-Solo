@@ -1,0 +1,83 @@
+{
+  "schema": [
+    {
+      "name": "playerMaxSpeedX",
+      "type": "number",
+      "label": "Runner Sprint Speed",
+      "default": 460,
+      "min": 320,
+      "max": 640,
+      "step": 20
+    },
+    {
+      "name": "playerJumpForce",
+      "type": "number",
+      "label": "Spring Jump Force",
+      "default": 760,
+      "min": 600,
+      "max": 940,
+      "step": 20
+    },
+    {
+      "name": "bouncePadForce",
+      "type": "number",
+      "label": "Bounce Pad Power",
+      "default": 1060,
+      "min": 840,
+      "max": 1300,
+      "step": 20
+    },
+    {
+      "name": "brainShiftMinSec",
+      "type": "number",
+      "label": "Brain Shift Min (s)",
+      "default": 4.5,
+      "min": 2.5,
+      "max": 8.0,
+      "step": 0.5
+    },
+    {
+      "name": "brainShiftMaxSec",
+      "type": "number",
+      "label": "Brain Shift Max (s)",
+      "default": 7.5,
+      "min": 4.5,
+      "max": 12.0,
+      "step": 0.5
+    },
+    {
+      "name": "paceBotSpeedFactor",
+      "type": "number",
+      "label": "Brain Shadow Pace",
+      "default": 0.96,
+      "min": 0.7,
+      "max": 1.25,
+      "step": 0.02
+    },
+    {
+      "name": "powerUpsEnabledDefault",
+      "type": "boolean",
+      "label": "Mystery Orbs Enabled",
+      "default": true
+    },
+    {
+      "name": "defaultMusicVolume",
+      "type": "number",
+      "label": "Default Music Volume",
+      "default": 0.25,
+      "min": 0,
+      "max": 0.8,
+      "step": 0.05
+    }
+  ],
+  "values": {
+    "playerMaxSpeedX": 460,
+    "playerJumpForce": 760,
+    "bouncePadForce": 1060,
+    "brainShiftMinSec": 4.5,
+    "brainShiftMaxSec": 7.5,
+    "paceBotSpeedFactor": 0.96,
+    "powerUpsEnabledDefault": true,
+    "defaultMusicVolume": 0.25
+  }
+}
